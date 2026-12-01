@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.4](https://github.com/heroku/heroku-data-privatelink-cli/compare/plugin-data-privatelink-v2.0.3...plugin-data-privatelink-v2.0.4) (2026-12-01)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#196](https://github.com/heroku/heroku-data-privatelink-cli/issues/196)) ([cdfa51a](https://github.com/heroku/heroku-data-privatelink-cli/commit/cdfa51aa13f5880242198166fcc8092c1e2566f5))
+
 ## [2.0.3](https://github.com/heroku/heroku-data-privatelink-cli/compare/plugin-data-privatelink-v2.0.2...plugin-data-privatelink-v2.0.3) (2026-10-29)
 
 

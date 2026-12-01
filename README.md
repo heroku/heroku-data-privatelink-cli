@@ -18,7 +18,7 @@ $ npm install -g @heroku-cli/plugin-data-privatelink
 $ heroku COMMAND
 running command...
 $ heroku (--version)
-@heroku-cli/plugin-data-privatelink/2.0.4 linux-x64 node-v22.23.5
+@heroku-cli/plugin-data-privatelink/2.0.5 linux-x64 node-v22.23.5
 $ heroku --help [COMMAND]
 USAGE
   $ heroku COMMAND

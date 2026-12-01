@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.5](https://github.com/heroku/heroku-data-privatelink-cli/compare/plugin-data-privatelink-v2.0.4...plugin-data-privatelink-v2.0.5) (2026-12-01)
+
+
+### Dependencies
+
+* bump ws from 8.21.1 to 8.23.1 ([#198](https://github.com/heroku/heroku-data-privatelink-cli/issues/198)) ([ad5c930](https://github.com/heroku/heroku-data-privatelink-cli/commit/ad5c930064226cfb111c2c242de04b82fb48d824))
+
 ## [2.0.4](https://github.com/heroku/heroku-data-privatelink-cli/compare/plugin-data-privatelink-v2.0.3...plugin-data-privatelink-v2.0.4) (2026-12-01)
 
 

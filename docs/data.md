@@ -33,7 +33,7 @@ EXAMPLES
   $ heroku data:privatelink postgresql-sushi-12345 --app my-app
 ```
 
-_See code: [src/commands/data/privatelink/index.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.4/src/commands/data/privatelink/index.ts)_
+_See code: [src/commands/data/privatelink/index.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.5/src/commands/data/privatelink/index.ts)_
 
 ## `heroku data:privatelink:access DATABASE`
 
@@ -57,7 +57,7 @@ EXAMPLES
   $ heroku data:privatelink:access postgresql-sushi-12345 --app my-app
 ```
 
-_See code: [src/commands/data/privatelink/access/index.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.4/src/commands/data/privatelink/access/index.ts)_
+_See code: [src/commands/data/privatelink/access/index.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.5/src/commands/data/privatelink/access/index.ts)_
 
 ## `heroku data:privatelink:access:add DATABASE`
 
@@ -84,7 +84,7 @@ EXAMPLES
   $ heroku data:privatelink:access:add postgresql-sushi-12345 --aws-account-id 123456789012:user/abc --aws-account-id 123456789012:user/xyz --app my-app
 ```
 
-_See code: [src/commands/data/privatelink/access/add.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.4/src/commands/data/privatelink/access/add.ts)_
+_See code: [src/commands/data/privatelink/access/add.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.5/src/commands/data/privatelink/access/add.ts)_
 
 ## `heroku data:privatelink:access:remove DATABASE`
 
@@ -111,7 +111,7 @@ EXAMPLES
   $ heroku data:privatelink:access:remove postgresql-sushi-12345 --aws-account-id 123456789012:user/abc --aws-account-id 123456789012:user/xyz --app my-app
 ```
 
-_See code: [src/commands/data/privatelink/access/remove.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.4/src/commands/data/privatelink/access/remove.ts)_
+_See code: [src/commands/data/privatelink/access/remove.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.5/src/commands/data/privatelink/access/remove.ts)_
 
 ## `heroku data:privatelink:create DATABASE`
 
@@ -138,7 +138,7 @@ EXAMPLES
   $ heroku data:privatelink:create postgresql-sushi-12345 --aws-account-id 123456789012:user/abc --aws-account-id 123456789012:user/xyz --app my-app
 ```
 
-_See code: [src/commands/data/privatelink/create.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.4/src/commands/data/privatelink/create.ts)_
+_See code: [src/commands/data/privatelink/create.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.5/src/commands/data/privatelink/create.ts)_
 
 ## `heroku data:privatelink:destroy DATABASE`
 
@@ -162,7 +162,7 @@ EXAMPLES
   $ heroku data:privatelink:destroy postgresql-sushi-12345 --app my-app
 ```
 
-_See code: [src/commands/data/privatelink/destroy.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.4/src/commands/data/privatelink/destroy.ts)_
+_See code: [src/commands/data/privatelink/destroy.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.5/src/commands/data/privatelink/destroy.ts)_
 
 ## `heroku data:privatelink:wait DATABASE`
 
@@ -186,4 +186,4 @@ EXAMPLES
   $ heroku data:privatelink:wait postgresql-sushi-12345 --app my-app
 ```
 
-_See code: [src/commands/data/privatelink/wait.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.4/src/commands/data/privatelink/wait.ts)_
+_See code: [src/commands/data/privatelink/wait.ts](https://github.com/heroku/heroku-data-privatelink-cli/blob/plugin-data-privatelink-v2.0.5/src/commands/data/privatelink/wait.ts)_

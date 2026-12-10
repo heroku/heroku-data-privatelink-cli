@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.5](https://github.com/heroku/heroku-data-privatelink-cli/compare/plugin-data-privatelink-v2.0.4...plugin-data-privatelink-v2.0.5) (2026-12-10)
+
+
+### Dependencies
+
+* bump ws from 8.21.1 to 8.23.1 ([#198](https://github.com/heroku/heroku-data-privatelink-cli/issues/198)) ([ad5c930](https://github.com/heroku/heroku-data-privatelink-cli/commit/ad5c930064226cfb111c2c242de04b82fb48d824))
+* override minimatch and glob to patched majors (security) ([#200](https://github.com/heroku/heroku-data-privatelink-cli/issues/200)) ([f7216e1](https://github.com/heroku/heroku-data-privatelink-cli/commit/f7216e13397a0047218cb8b07a7f68f7c2058d93))
+
 ## [2.0.4](https://github.com/heroku/heroku-data-privatelink-cli/compare/plugin-data-privatelink-v2.0.3...plugin-data-privatelink-v2.0.4) (2026-12-01)
 
 

@@ -56,6 +56,18 @@ describe('data:privatelink', () => {
     expect(actual).to.include(removeAllWhitespace('123456 arn:aws:iam::12345567890:root Available'))
   })
 
+  it('sends the stored token on the first request', async () => {
+    shogun = nock('https://api.data.heroku.com', {reqheaders: {authorization: 'Bearer test-api-key'}})
+    shogun
+      .get('/private-link/v0/databases/postgres-123')
+      .reply(200, privateLinkOperational)
+    api
+      .post('/actions/addons/resolve')
+      .reply(200, addonsFetcherResponse)
+
+    await runCommand(Cmd, ['postgres-123', '--app', 'myapp'])
+  })
+
   it('tells the user to run heroku data:privatelink:wait for a newly created endpoint', async () => {
     shogun
       .get('/private-link/v0/databases/postgres-123')

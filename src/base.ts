@@ -9,12 +9,10 @@ export default abstract class BaseCommand extends Command {
   public constructor(argv: string[], config: Config) {
     super(argv, config)
 
+    // No authorization header here: APIClient adds the token per request, like core pg/redis commands.
     const client = new APIClient(this.config, {})
     client.defaults.host = process.env.HEROKU_DATA_HOST || 'api.data.heroku.com'
-    client.defaults.headers = {
-      ...this.heroku.defaults.headers,
-      authorization: `Basic ${Buffer.from(':' + this.heroku.auth).toString('base64')}`,
-    } as OutgoingHttpHeaders
+    client.defaults.headers = {...this.heroku.defaults.headers} as OutgoingHttpHeaders
     this.shogun = client
   }
 
